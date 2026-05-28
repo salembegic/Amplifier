@@ -19079,7 +19079,7 @@
 		)
 	)
 	(gr_text "I2C"
-		(at 86.7 60.1 0)
+		(at 86.8 60.1 0)
 		(layer "F.SilkS" knockout)
 		(uuid "0410f056-709e-431a-b6eb-cafdcee40a62")
 		(effects
