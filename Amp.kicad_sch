@@ -2741,6 +2741,231 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Conn_01x03_Pin_1"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J5"
+				(at -1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "Conn_01x03_Pin"
+				(at -1.27 -1.2699 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x03, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x03_Pin_1_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x02_Pin"
 			(pin_names
 				(offset 1.016)
@@ -3685,148 +3910,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:NetTie_2"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "NT"
-				(at 0 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "NetTie_2"
-				(at 0 -1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Net tie, 2 pins"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "net tie short"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "Net*Tie*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "NetTie_2_0_1"
-				(polyline
-					(pts
-						(xy -1.27 0) (xy 1.27 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "NetTie_2_1_1"
-				(pin passive line
-					(at -2.54 0 0)
-					(length 2.54)
-					(name "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 0 180)
-					(length 2.54)
-					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -3950,184 +4033,6 @@
 					(at 0 -3.81 90)
 					(length 1.27)
 					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5179,12 +5084,6 @@
 		(uuid "b7c05fe3-ea84-4119-b16c-b27bc5cf5bb2")
 	)
 	(junction
-		(at 73.66 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06189627-f0f1-496d-bd44-8cae019b766a")
-	)
-	(junction
 		(at 203.2 53.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5219,6 +5118,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1acaddcb-f8e7-4ee3-a2e9-4381b99c7918")
+	)
+	(junction
+		(at 73.66 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20ccc836-4785-40f2-a96c-6267233ebd41")
 	)
 	(junction
 		(at 190.5 93.98)
@@ -5465,12 +5370,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1755b97-2821-4ad3-a226-c7ce21fb1f5b")
-	)
-	(junction
-		(at 63.5 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c1a4d3d1-cb51-4d98-87c3-f4f65eb6d55b")
 	)
 	(junction
 		(at 233.68 127)
@@ -6029,16 +5928,6 @@
 			(type default)
 		)
 		(uuid "40ee5796-ff80-4c55-8eb2-960b4e4c5f31")
-	)
-	(wire
-		(pts
-			(xy 55.88 96.52) (xy 53.34 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41fec96c-5e98-488e-8359-5871e705bed7")
 	)
 	(wire
 		(pts
@@ -7002,6 +6891,16 @@
 	)
 	(wire
 		(pts
+			(xy 63.5 96.52) (xy 73.66 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dba84553-380d-49b2-8820-64543786f413")
+	)
+	(wire
+		(pts
 			(xy 83.82 83.82) (xy 81.28 83.82)
 		)
 		(stroke
@@ -7132,16 +7031,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 96.52) (xy 73.66 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7200f39-1ac5-4d28-a53e-08b2c0813b11")
-	)
-	(wire
-		(pts
 			(xy 76.2 66.04) (xy 76.2 55.88)
 		)
 		(stroke
@@ -7249,16 +7138,6 @@
 			(type default)
 		)
 		(uuid "f8eccd62-38f1-46d1-b6d0-e06ebb56aa8d")
-	)
-	(wire
-		(pts
-			(xy 60.96 96.52) (xy 63.5 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb8c4267-00a8-4ebb-a1d7-f9e1efb81f11")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7987,7 +7866,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b71e4ec-e458-4206-931b-accf5d1abbf1")
-		(property "Reference" "TP12"
+		(property "Reference" "TP9"
 			(at 146.812 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +7928,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP12")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -8403,85 +8282,6 @@
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
 					(reference "U1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 146.05 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0ff23bc7-3d5b-440c-9124-80d4933faac2")
-		(property "Reference" "TP9"
-			(at 147.32 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 147.32 46.9899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 151.13 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1c77bea7-3358-44e3-9ee5-a2d3d6ec5ef2")
-		)
-		(instances
-			(project "Amp"
-				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -9063,6 +8863,92 @@
 		)
 	)
 	(symbol
+		(lib_id "Jumper:SolderJumper_3_Bridged12")
+		(at 59.69 96.52 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25687bb3-48e3-4e56-b4bc-100ef4606f70")
+		(property "Reference" "JP1"
+			(at 58.42 99.06 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SolderJumper_3_Bridged12"
+			(at 57.15 95.2501 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm"
+			(at 59.69 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3-pole Solder Jumper, pins 1+2 closed/bridged"
+			(at 72.39 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "b78c6911-f961-487f-a655-b34e88476213")
+		)
+		(pin "1"
+			(uuid "ed50c680-ec16-40f8-80e4-8c80c52d5bbd")
+		)
+		(pin "2"
+			(uuid "6964558e-173d-4b29-8a0d-56c95f47a062")
+		)
+		(instances
+			(project "Amp"
+				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
+					(reference "JP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
 		(at 38.1 168.91 0)
 		(unit 1)
@@ -9556,7 +9442,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33512c48-4366-4e42-8b70-4f12552391eb")
-		(property "Reference" "TP21"
+		(property "Reference" "TP18"
 			(at 223.52 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9618,7 +9504,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP21")
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -9941,7 +9827,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V2")
-		(at 53.34 96.52 0)
+		(at 59.69 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9952,7 +9838,7 @@
 		(fields_autoplaced yes)
 		(uuid "3782cba0-faf7-4975-a4cd-6befebe6c3d4")
 		(property "Reference" "#PWR03"
-			(at 53.34 100.33 0)
+			(at 59.69 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9963,7 +9849,7 @@
 			)
 		)
 		(property "Value" "+1V2"
-			(at 53.34 91.44 0)
+			(at 59.69 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9973,7 +9859,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 53.34 96.52 0)
+			(at 59.69 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9984,7 +9870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 96.52 0)
+			(at 59.69 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9995,7 +9881,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V2\""
-			(at 53.34 96.52 0)
+			(at 59.69 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10109,7 +9995,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3a177752-97ba-4f41-b168-b405ceec91bb")
-		(property "Reference" "TP10"
+		(property "Reference" "TP7"
 			(at 146.812 49.784 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10171,7 +10057,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP10")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10251,85 +10137,6 @@
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 146.05 40.64 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3b9e8a4a-a2f2-4b61-8245-1c3d926aaa62")
-		(property "Reference" "TP7"
-			(at 147.32 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 147.32 41.9099 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 151.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 40.64 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ecd2c1cf-6477-4197-8b40-05cae1150b42")
-		)
-		(instances
-			(project "Amp"
-				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10665,7 +10472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "445c8935-ee3f-4d72-817f-b15bd824c280")
-		(property "Reference" "J5"
+		(property "Reference" "J6"
 			(at 152.4 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10736,7 +10543,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "J5")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -10753,7 +10560,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4541f843-f1ac-4a5b-9f74-6ad52db5cfc5")
-		(property "Reference" "TP13"
+		(property "Reference" "TP10"
 			(at 146.812 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10815,7 +10622,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP13")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -10914,7 +10721,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b901be7-33b6-4869-803d-dd4c7f150656")
-		(property "Reference" "TP20"
+		(property "Reference" "TP17"
 			(at 223.52 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10976,7 +10783,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP20")
+					(reference "TP17")
 					(unit 1)
 				)
 			)
@@ -11073,7 +10880,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4f85ff94-0c90-47c8-8fb4-0472a3e2d13e")
-		(property "Reference" "J9"
+		(property "Reference" "J10"
 			(at 209.804 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11142,7 +10949,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "J9")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -11874,7 +11681,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63c4d739-4c93-4065-94f1-49d30207e662")
-		(property "Reference" "TP19"
+		(property "Reference" "TP16"
 			(at 223.52 34.2899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11936,7 +11743,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP19")
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -12621,7 +12428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6c22ecf3-3d3a-4136-8c56-fb9df6a58b20")
-		(property "Reference" "TP11"
+		(property "Reference" "TP8"
 			(at 146.812 52.324 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12683,7 +12490,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP11")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -12769,87 +12576,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:NetTie_2")
-		(at 58.42 96.52 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ed69297-e5d9-4fcd-b62f-661041855ab2")
-		(property "Reference" "NT1"
-			(at 58.674 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NetTie_2"
-			(at 59.6899 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
-			(at 58.42 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Net tie, 2 pins"
-			(at 58.42 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "68b19c58-6e8b-41f8-bff6-5007ebe47859")
-		)
-		(pin "2"
-			(uuid "9f3582c0-624c-48af-ab19-99b9b791af92")
-		)
-		(instances
-			(project "Amp"
-				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "NT1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 177.8 111.76 0)
 		(mirror y)
@@ -12923,88 +12649,6 @@
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
 					(reference "#PWR017")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 63.5 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "717d7b5f-c912-47d4-b452-cf5e573f11c8")
-		(property "Reference" "JP1"
-			(at 58.166 101.6 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 66.04 102.8699 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 63.5 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 68.58 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "295341dc-a8bb-4677-a910-85286b79ff36")
-		)
-		(pin "2"
-			(uuid "c557047d-2dd5-41b8-94f7-6045ac8a7a9d")
-		)
-		(instances
-			(project "Amp"
-				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -13727,85 +13371,6 @@
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
 					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint_Small")
-		(at 146.05 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8c756ac7-1430-4e16-8510-d07f4636f117")
-		(property "Reference" "TP8"
-			(at 147.32 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint_Small"
-			(at 147.32 44.4499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "702b8a7e-5abc-48c9-8bc0-a94332895690")
-		)
-		(instances
-			(project "Amp"
-				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -14609,6 +14174,93 @@
 		)
 	)
 	(symbol
+		(lib_name "Conn_01x03_Pin_1")
+		(lib_id "Connector:Conn_01x03_Pin")
+		(at 151.13 40.64 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9bbcc98a-73ca-42da-b663-d8f1c37dece1")
+		(property "Reference" "J5"
+			(at 152.4 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x03_Pin"
+			(at 152.4 41.9099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 151.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 151.13 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "5a9ef805-49bf-41a5-a22e-9242e5e89120")
+		)
+		(pin "1"
+			(uuid "3dc27d43-8b6c-4851-ac5e-d48f99d77572")
+		)
+		(pin "2"
+			(uuid "44a26c1f-15a0-40bc-b35c-09fb0f15e079")
+		)
+		(instances
+			(project "Amp"
+				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 254 134.62 0)
 		(mirror y)
@@ -14936,7 +14588,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa88c33e-038b-4e00-8255-cd671ddbf458")
-		(property "Reference" "TP15"
+		(property "Reference" "TP12"
 			(at 146.812 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14998,7 +14650,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP15")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -15257,7 +14909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bb39f2d6-2447-49c5-8a28-4f182f3d86e4")
-		(property "Reference" "J7"
+		(property "Reference" "J8"
 			(at 157.734 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15326,7 +14978,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "J7")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -15423,7 +15075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c065b1ee-cdab-42c4-90b6-e5137bc1789d")
-		(property "Reference" "TP16"
+		(property "Reference" "TP13"
 			(at 146.812 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15485,7 +15137,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP16")
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -16388,7 +16040,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec95ed41-c92b-4eac-95e3-2e4988393e49")
-		(property "Reference" "TP17"
+		(property "Reference" "TP14"
 			(at 146.812 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16450,7 +16102,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP17")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -16467,7 +16119,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ed465343-4b5f-459e-8307-ca8237e256cd")
-		(property "Reference" "TP14"
+		(property "Reference" "TP11"
 			(at 146.812 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16529,7 +16181,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP14")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -16537,7 +16189,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 63.5 106.68 0)
+		(at 59.69 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -16549,7 +16201,7 @@
 		(fields_autoplaced yes)
 		(uuid "ed5e7025-8732-4373-99d0-012598bde7e0")
 		(property "Reference" "#PWR04"
-			(at 63.5 113.03 0)
+			(at 59.69 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16560,7 +16212,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 63.5 111.76 0)
+			(at 59.69 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16570,7 +16222,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 106.68 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16581,7 +16233,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 106.68 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16592,7 +16244,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 63.5 106.68 0)
+			(at 59.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16785,7 +16437,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f04b9df5-9e3b-472f-9805-1e5abfa9a6da")
-		(property "Reference" "J6"
+		(property "Reference" "J7"
 			(at 157.734 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16854,7 +16506,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "J6")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -17187,7 +16839,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f64693cd-ee0d-4408-a4bd-008db9367138")
-		(property "Reference" "J8"
+		(property "Reference" "J9"
 			(at 184.15 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17250,7 +16902,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "J8")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -17665,7 +17317,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fef7860d-c7d3-4f12-9f18-a52de3d73775")
-		(property "Reference" "TP18"
+		(property "Reference" "TP15"
 			(at 223.52 26.6699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17727,7 +17379,7 @@
 		(instances
 			(project "Amp"
 				(path "/a2366851-fa96-47bc-b589-f73cbe091378"
-					(reference "TP18")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
